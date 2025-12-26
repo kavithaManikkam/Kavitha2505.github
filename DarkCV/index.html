@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <met#aeb3b8et="utf-8">
+        <title>DarkCV - Bootstrap CV Resume Template</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Free Website Template" name="keywords">
+        <meta content="Free Website Template" name="description">
+
+        <!-- Favicon -->
+        <link href="img/favicon.ico" rel="icon">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+        <!-- Icon Font Stylesheet -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4 sticky-lg-top vh-100">
+                    <div class="d-flex flex-column h-100 text-center overflow-auto shadow">
+<body>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <p class="intro">Hello, I'm</p>
+
+    <h1>Kavitha</h1>
+    <p class="location"> from India</p>
+
+   <p class="specializing">Specializing in</p>
+<h2 class="typing-text"></h2>
+<script>
+  const skills = [
+    "Front End Developer",
+    "React JS",
+    "Back End Developer",
+    "SQL Developer",
+    "Responsive Web Design"
+  ];
+
+  const typingElement = document.querySelector(".typing-text");
+
+  let skillIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
+
+  const typingSpeed = 100;
+  const deletingSpeed = 60;
+  const pauseAfterType = 1200;
+  const pauseAfterDelete = 300;
+
+  function typeLoop() {
+    const currentSkill = skills[skillIndex];
+
+    if (!isDeleting) {
+      typingElement.textContent = currentSkill.slice(0, charIndex + 1);
+      charIndex++;
+
+      if (charIndex === currentSkill.length) {
+        setTimeout(() => (isDeleting = true), pauseAfterType);
+      }
+    } else {
+      typingElement.textContent = currentSkill.slice(0, charIndex - 1);
+      charIndex--;
+
+      if (charIndex === 0) {
+        isDeleting = false;
+        skillIndex = (skillIndex + 1) % skills.length;
+        setTimeout(() => {}, pauseAfterDelete);
+      }
+    }
+
+    setTimeout(typeLoop, isDeleting ? deletingSpeed : typingSpeed);
+  }
+
+  typeLoop();
+</script>
+
+
+    <p class="description">
+      Developing reliable and efficient backend applications with a strong
+      focus on clean code and real-world problem solving.
+    </p>
+  </section>
+
+</body>                        
+                        <img class="w-100 img-fluid mb-4" src="img/profile.jpeg" alt="Image">
+                       
+                        <div class="d-flex justify-content-center mt-auto mb-3">
+                            <a class="btn btn-secondary btn-square mx-1" href="https://x.com/Kavitha25052"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-secondary btn-square mx-1" href="https://www.facebook.com/61568978285557/posts/pfbid02LEPpuAhsMg8NpjpLexSedmRSpNYdWizpZuZjjuRkTBhDRzETN867pKDCzRUKWavXl/?app=fbl"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-secondary btn-square mx-1" href="https://www.linkedin.com/in/kavitha-m-2a9a3028b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-secondary btn-square mx-1" href="https://github.com/kavithaManikkam"><i class="fab fa-github"></i></a>
+                        </div>
+                       <div class="text-center mt-4">
+  <a href="assets/resume/Kavitha_Resume.pdf"
+     class="btn btn-primary px-4 py-2 d-inline-flex align-items-center gap-2"
+     download
+     title="Download Resume">
+
+    Download Resume
+    <i class="bi bi-arrow-down-circle-fill fs-5"></i>
+
+  </a>
+</div>
+
+
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <!-- About Start -->
+                    <section class="py-5 border-bottom wow fadeInUp" data-wow-delay="0.1s">
+                        <h1 class="title pb-3 mb-5">About Me</h1>
+                        <p><h5 class="fw-bold text-primary">👤‍⬛ Who I Am</h5></p>
+
+<p>
+A detail-driven Java & Full Stack Developer with a passion for building reliable
+applications and clean user experiences.
+</p>
+
+<p>
+I am passionate about developing scalable and efficient web applications that
+combine strong backend logic with simple, intuitive interfaces. With hands-on
+experience in Java, Spring Boot, SQL, and modern web technologies, I enjoy
+turning ideas into practical solutions that solve real problems.
+</p>
+
+<p>
+I focus on writing clean, maintainable code, continuously improving my skills,
+and understanding how technology can create meaningful user experiences.
+</p>
+
+<div class="philosophy-box">
+  <span class="emoji">🧠</span>
+  <strong>My Philosophy:</strong> I believe great software is built where problem-solving, clean architecture, and user needs come together. Every project I work on is an opportunity to learn, improve, and deliver solutions that are both functional and dependable.
+</div>
+
+                        <div class="row mb-4">
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Name:</span> Kavitha
+                            </div>
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Birthday:</span> 25 May 2004
+                            </div>
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Degree:</span> Bachelor
+                            </div>
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Experience:</span> Fresher
+                            </div>
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Phone:</span> +91 9342201957
+                            </div>
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Email:</span> kavithamanickam2004@gmail.com
+                            </div>
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Address:</span> Chennai, Tamil Nadu
+                            </div>
+                            <div class="col-sm-6 py-1">
+                                <span class="fw-medium text-primary">Freelance:</span> Available
+                            </div>
+                        </div>
+                        <div class="row g-4">
+                            <div class="col-md-4 col-lg-6 col-xl-4">
+                                <div class="d-flex bg-secondary p-4">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">5</h1>
+                                    <div class="ps-3">
+                                        <p class="mb-0">Months of</p>
+                                        <h5 class="mb-0"> Internship Experience</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-lg-6 col-xl-4">
+                                <div class="d-flex bg-secondary p-4">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">7</h1>
+                                    <div class="ps-3">
+                                        <p class="mb-0">Real World</p>
+                                        <h5 class="mb-0">Projects</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-lg-6 col-xl-4">
+                                <div class="d-flex bg-secondary p-4">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">20</h1>
+                                    <div class="ps-3">
+                                        <p class="mb-0">Demo</p>
+                                        <h5 class="mb-0">Projects</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- About End -->
+
+                    <!-- Skills Start -->
+                    <section class="py-5 border-bottom wow fadeInUp" data-wow-delay="0.1s">
+                        <h1 class="title pb-3 mb-5">Skills</h1>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="skill mb-4">
+                                    <div class="d-flex justify-content-between">
+                                        <p class="mb-2">HTML & CSS</p>
+                                        <p class="mb-2">95%</p>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill mb-4">
+                                    <div class="d-flex justify-content-between">
+                                        <p class="mb-2">Javascript</p>
+                                        <p class="mb-2">85%</p>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="skill mb-4">
+                                    <div class="d-flex justify-content-between">
+                                        <p class="mb-2">React JS</p>
+                                        <p class="mb-2">80%</p>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="skill mb-4">
+                                    <div class="d-flex justify-content-between">
+                                        <p class="mb-2">Core Java</p>
+                                        <p class="mb-2">90%</p>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                   <div class="skill mb-4">
+                                    <div class="d-flex justify-content-between">
+                                         <p class="mb-2">Spring & Spring Boot</p>
+                                         <p class="mb-2">80%</p>
+                                    </div>
+                                     <div class="progress">
+                                     <div class="progress-bar bg-success" role="progressbar"
+                                              aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                     </div>
+                                    </div>
+                                <div class="skill mb-4">
+                                    <div class="d-flex justify-content-between">
+                                        <p class="mb-2">Database & SQL</p>
+                                        <p class="mb-2">85%</p>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar bg-info" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Skills End -->
+
+                    <!-- Education Journey Start -->
+                 <section class="py-5">
+  <h1 class="title pb-3 mb-5">Education Journey</h1>
+
+  <div class="education-timeline">
+
+    <div class="education-item">
+      <span class="timeline-dot"></span>
+      <div class="education-box">
+        <h5 class="edu-year">2021 – 2025</h5>
+        <p class="edu-college">SRI RAAJA RAAJAN COLLEGE OF ENGINEERING</p>
+        <p class="edu-degree">BE Computer Science Engineering</p>
+        <p class="edu-score">CGPA: 8.32</p>
+      </div>
+    </div>
+
+    <div class="education-item">
+      <span class="timeline-dot"></span>
+      <div class="education-box">
+        <h5 class="edu-year">2018 – 2020</h5>
+        <p class="edu-college">AYYAKKANNU GOVT. HR. SEC. SCHOOL</p>
+        <p class="edu-degree">Higher Secondary (HSC)</p>
+        <p class="edu-score">Percentage: 89%</p>
+      </div>
+    </div>
+
+    <div class="education-item">
+      <span class="timeline-dot"></span>
+      <div class="education-box">
+        <h5 class="edu-year">2016 – 2018</h5>
+        <p class="edu-college">AYYAKKANNU GOVT. HR. SEC. SCHOOL</p>
+        <p class="edu-degree">Secondary School (SSLC)</p>
+        <p class="edu-score">Percentage: 90%</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+                <!-- DIVIDER GOES HERE -->
+<div class="section-divider"></div>
+
+
+                    <!-- Education Journey End -->
+                    
+                     <!-- Personal Interests start -->
+<section class="py-5 wow fadeInUp" data-wow-delay="0.1s">
+    <h1 class="title pb-3 mb-5">Personal Interests</h1>
+
+    <div class="interests-grid">
+        <div class="interest-box">
+            <i class="bi bi-controller"></i>
+            <div>
+                <span class="interest-title">Gaming</span>
+                <p class="interest-desc">Strategy & casual games</p>
+            </div>
+        </div>
+
+        <div class="interest-box">
+            <i class="bi bi-book"></i>
+            <div>
+                <span class="interest-title">Reading</span>
+                <p class="interest-desc">Tech books & fiction</p>
+            </div>
+        </div>
+
+        <div class="interest-box">
+            <i class="bi bi-film"></i>
+            <div>
+                <span class="interest-title">Movies</span>
+                <p class="interest-desc">Thrillers & inspirational films</p>
+            </div>
+        </div>
+
+        <div class="interest-box">
+            <i class="bi bi-code-slash"></i>
+            <div>
+                <span class="interest-title">Coding</span>
+                <p class="interest-desc">Building web applications & learning</p>
+            </div>
+        </div>
+
+        <div class="interest-box">
+            <i class="bi bi-lightbulb"></i>
+            <div>
+                <span class="interest-title">Problem Solving</span>
+                <p class="interest-desc">Puzzles & algorithms</p>
+            </div>
+        </div>
+
+        <div class="interest-box">
+            <i class="bi bi-cpu"></i>
+            <div>
+                <span class="interest-title">Learning</span>
+                <p class="interest-desc">New technologies & frameworks</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Personal Interests End -->
+
+     </section>
+                <!-- DIVIDER GOES HERE -->
+<div class="section-divider"></div>
+
+
+              <!-- Experience -->
+ <section class="py-5 border-bottom wow fadeInUp" data-wow-delay="0.1s">
+    <h1 class="title pb-3 mb-5">EXPERIENCE</h1>
+     <div class="border-start border-2 border-light pt-2 ps-5">
+                            <div class="position-relative mb-4">
+
+    <div class="row g-4">
+        <!-- Experience 1 -->
+        <div class="col-12">
+            <div class="experience-box">
+                <span class="exp-date">feb 2025 – jun 2025</span>
+                <h5 class="exp-company">BESANT TECHNOLOGY - Full stack web Developer(Intern)</h5>
+                <p class="exp-desc">
+                    developed responsive web applications using React.js and Node.js with a focus
+                    on performance optimization and user experience.
+                </p>
+            </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="col-12">
+            <div class="experience-box">
+                <h5 class="exp-company">Open to New Opportunities</h5>
+                <p class="exp-desc">
+                    Currently seeking new challenges fa-android
+                    collaboration in web development and sofware engineering.
+                    Let's create something amazing together!
+                </p>
+            </div>
+        </div>
+
+        
+    </div>
+</section>
+<!-- Work Experience End -->
+
+
+
+
+                   <!-- Portfolio Section -->
+<section class="py-5 border-bottom wow fadeInUp" data-wow-delay="0.1s">
+    <h1 class="title pb-3 mb-5">Portfolio</h1>
+
+    <!-- Filters -->
+    <div class="row">
+        <div class="col-12 text-center mb-4">
+            <ul class="list-inline mb-4" id="portfolio-flters">
+                <li class="btn btn-secondary active" data-filter="*"><i class="fa fa-star me-2"></i>All</li>
+                <li class="btn btn-secondary" data-filter=".frontend"><i class="fa fa-code me-2"></i>Frontend</li>
+                <li class="btn btn-secondary" data-filter=".fullstack"><i class="fa fa-database me-2"></i>Full Stack</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Portfolio Items -->
+    <div class="row portfolio-container">
+        <!-- Project 1 -->
+        <div class="col-md-6 mb-4 portfolio-item frontend">
+            <div class="position-relative overflow-hidden mb-2">
+                <img class="img-fluid w-100" src="img/portfolio-1.jpeg" alt="Real-Time Chat App">
+                <div class="portfolio-btn d-flex flex-column align-items-center justify-content-center">
+                    <h6 class="text-light mb-1">Real-Time Chat App</h6>
+                    <small class="text-light mb-2"></small>
+                    <a href="https://github.com/kavithaManikkam/CHatApp.git" target="_blank">
+                        <i class="bi bi-github text-light"></i>
+                    </a>
+                    <a href="live-demo-link" target="_blank" class="mt-2">
+                        <i class="bi bi-box-arrow-up-right text-light"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 mb-4 portfolio-item fullstack">
+            <div class="position-relative overflow-hidden mb-2">
+                <img class="img-fluid w-100" src="img/portfolio-2.jpeg" alt="E-Commerce Dress Shopping">
+                <div class="portfolio-btn d-flex flex-column align-items-center justify-content-center">
+                    <h6 class="text-light mb-1">E-Commerce Dress Shopping</h6>
+                    <small class="text-light mb-2"></small>
+                    <a href="https://github.com/kavithaManikkam/nastra.git" target="_blank">
+                        <i class="bi bi-github text-light"></i>
+                    </a>
+                    <a href="live-demo-link" target="_blank" class="mt-2">
+                        <i class="bi bi-box-arrow-up-right text-light"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 mb-4 portfolio-item frontend">
+            <div class="position-relative overflow-hidden mb-2">
+                <img class="img-fluid w-100" src="img/portfolio-3.jpeg" alt="Portfolio Website">
+                <div class="portfolio-btn d-flex flex-column align-items-center justify-content-center">
+                    <h6 class="text-light mb-1">Portfolio Website</h6>
+                    <small class="text-light mb-2"></small>
+                    <a href="https://github.com/yourusername/portfolio" target="_blank">
+                        <i class="bi bi-github text-light"></i>
+                    </a>
+                    <a href="live-demo-link" target="_blank" class="mt-2">
+                        <i class="bi bi-box-arrow-up-right text-light"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-md-6 mb-4 portfolio-item fullstack">
+            <div class="position-relative overflow-hidden mb-2">
+                <img class="img-fluid w-100" src="img/portfolio-4.jpeg" alt="Admin Dashboard">
+                <div class="portfolio-btn d-flex flex-column align-items-center justify-content-center">
+                    <h6 class="text-light mb-1">Admin Dashboard</h6>
+                    <small class="text-light mb-2"></small>
+                    <a href="https://github.com/kavithaManikkam/Data-Analysis-Project-First.git" target="_blank">
+                        <i class="bi bi-github text-light"></i>
+                    </a>
+                    <a href="live-demo-link" target="_blank" class="mt-2">
+                        <i class="bi bi-box-arrow-up-right text-light"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Portfolio End -->
+
+
+                    <!-- Contact Start -->
+                    <section class="py-5 wow fadeInUp" data-wow-delay="0.1s" id="contact">
+    <h1 class="title pb-3 mb-5">Contact Me</h1>
+    <p class="mb-4">Feel free to get in touch for collaborations, internships, or project inquiries. I usually respond within 24 hours.</p>
+
+    <form action="mailto:your.email@example.com" method="POST" enctype="text/plain">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="form-floating">
+                    <input type="text" class="form-control border-0 bg-secondary" id="name" name="name" placeholder="Your Name" required>
+                    <label for="name">Your Name</label>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-floating">
+                    <input type="email" class="form-control border-0 bg-secondary" id="email" name="email" placeholder="Your Email" required>
+                    <label for="email">Your Email</label>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="form-floating">
+                    <input type="text" class="form-control border-0 bg-secondary" id="subject" name="subject" placeholder="Subject">
+                    <label for="subject">Subject</label>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="form-floating">
+                    <textarea class="form-control border-0 bg-secondary" placeholder="Leave a message here" id="message" name="message" style="height: 200px" required></textarea>
+                    <label for="message">Message</label>
+                </div>
+            </div>
+            <div class="col-12">
+                <button class="btn btn-primary w-100 py-3" type="submit">
+                    Send Message
+                    <i class="bi bi-envelope-fill ms-2"></i>
+                </button>
+            </div>
+        </div>
+    </form>
+</section>
+
+                
+                    <!-- Contact End -->
+
+                    <!-- Footer Start -->
+                    <section class="wow fadeIn" data-wow-delay="0.1s">
+                        <div class="bg-secondary text-light text-center p-5">
+                            <div class="d-flex justify-content-center mb-4">
+                                <a class="btn btn-dark btn-square mx-1" href="#"><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-dark btn-square mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-dark btn-square mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="btn btn-dark btn-square mx-1" href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                            <div class="d-flex justify-content-center mb-3">
+                                <a class="text-light px-3 border-end" href="#">Privacy</a>
+                                <a class="text-light px-3 border-end" href="#">Terms</a>
+                                <a class="text-light px-3 border-end" href="#">FAQs</a>
+                                <a class="text-light px-3" href="#">Help</a>
+                            </div>
+							
+                            <!--/*** The author’s attribution link must remain intact in the template. ***/-->
+                            <!--/*** If you wish to remove this credit link, please purchase the Pro Version . ***/-->
+                            <p class="m-0">&copy; All Rights Reserved. Designed by <a href="https://htmlcodex.com">HTML Codex</a></p>
+                        </div>
+                    </section>
+                    <!-- Footer End -->
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- Back to Top -->
+        <a href="#" class="back-to-top"><i class="fa fa-angle-double-up"></i></a>
+        
+        <!-- JavaScript Libraries -->
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/typed/typed.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/counterup/counterup.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        <script src="lib/isotope/isotope.pkgd.min.js"></script>
+        <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+        <!-- Contact Javascript File -->
+        <script src="mail/jqBootstrapValidation.min.js"></script>
+        <script src="mail/contact.js"></script>
+
+        <!-- Template Javascript -->
+        <script src="js/main.js"></script>
+    </body>
+</html>
